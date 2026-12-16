@@ -1,0 +1,45 @@
+# MyST project configuration: docs: https://mystmd.org/guide/configuration
+version: 1
+project:
+  title: "Your AI Chief of Staff"
+  subtitle: "Building a Team That Works for You with Claude. Part One"
+  authors:
+    - name: Carlos Marquez
+  keywords: []
+  license: CC-BY-NC-4.0
+  open_access: true
+  github: https://github.com/c-marq/your-ai-chief-of-staff
+  numbering:
+    heading_1: false
+    heading_2: false
+    heading_3: false
+    figure: true
+    table: true
+    equation: true
+  # Table of contents: convert-chapter.js appends chapters here
+  toc:
+    - file: index.md
+    - file: chapters/ch00-introduction.md
+    - title: "Chapter 1: Get in and get connected"
+      file: chapters/ch01-get-in-and-get-connected.md
+    - title: "Chapter 2: Skills and a second brain"
+      file: chapters/ch02-skills-and-a-second-brain.md
+    - title: "Chapter 3: The team"
+      file: chapters/ch03-the-team.md
+    - title: "Chapter 4: Guardrails"
+      file: chapters/ch04-guardrails.md
+    - title: Appendices
+      children:
+        - file: appendices/appendix-a-sample-skills.md
+        - file: appendices/appendix-b-sample-agents.md
+        - file: appendices/appendix-c-sample-plugins.md
+        - file: appendices/appendix-d-work-use-cases.md
+        - file: appendices/appendix-e-commands-shortcuts.md
+        - file: appendices/appendix-f-install-troubleshooting.md
+        - file: appendices/appendix-g-glossary.md
+
+site:
+  title: "Your AI Chief of Staff, Part One"
+  options:
+    logo_text: "Your AI Chief of Staff"
+    logo_url: "/your-ai-chief-of-staff/"
