@@ -125,11 +125,11 @@ A **Steps** box is a procedure you follow on the screen: what you need, the acti
 
 :::{figure} ../images/ch00-first-question.png
 :label: fig-ch00-first-question
-:alt: To be written from the finished screenshot.
+:alt: A Claude chat. The prompt asks for three short bullet points on what Claude could take off the user's plate this week. Claude answers with bold headings Holiday planning, Inbox and messages, and Household money, then asks which one to start with.
 :width: 80%
 :align: center
 
-Claude desktop app, on the Mac, checked December 2026. Look at the three bullet points above the message box.
+Claude desktop app, on the Mac, checked December 2026. Taken on a Max plan; Pro may differ. Look at the three bullet points under your prompt: your answer will name different jobs, because Claude answers for your week. A one-line status note above the answer was cut from the picture.
 :::
 ::::
 
