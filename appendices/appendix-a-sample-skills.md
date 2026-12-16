@@ -113,9 +113,9 @@ If you would rather start from the text above, paste it into a new chat and say:
 
 **A sample run.** Dana Reyes is an operations manager at a small distribution company. She uses the skill for two days. The dates in these samples are made up.
 
-> **Dana says, on a Monday:** Add pick up the dry cleaning tomorrow, and send Marcus the Brightline invoice question by Friday.
+> **Dana says, on a Monday:** Add pick up the dry cleaning tomorrow, and send Marcus the Bluewater invoice question by Friday.
 >
-> **Claude replies:** Added to This week: Pick up the dry cleaning (due Tue 9 Jun). Added to This week: Send Marcus the Brightline invoice question (due Fri 12 Jun).
+> **Claude replies:** Added to This week: Pick up the dry cleaning (due Tue 9 Jun). Added to This week: Send Marcus the Bluewater invoice question (due Fri 12 Jun).
 
 The next morning, Tuesday:
 
@@ -138,7 +138,7 @@ After those three requests, `todo.md` reads:
 
 ## This week
 
-- [ ] Send Marcus the Brightline invoice question (due Fri 12 Jun)
+- [ ] Send Marcus the Bluewater invoice question (due Fri 12 Jun)
 
 ## Someday
 
@@ -239,14 +239,14 @@ A short reply with four bold headings: Calendar, Email, To-do today and Start wi
 > **Calendar**
 >
 > - 9:00 Dock schedule review (Marcus, Priya)
-> - 11:30 Brightline Freight call
+> - 11:30 Bluewater Freight call
 > - Free: 12:00 to 14:00
 > - 14:00 Safety walk, Bay 3
 >
 > **Email**
 >
 > - Priya Nair: needs your OK on the weekend overtime list.
-> - Brightline Freight: asks to move the Thursday delivery window.
+> - Bluewater Freight: asks to move the Thursday delivery window.
 >
 > **To-do today**
 >
@@ -351,7 +351,7 @@ Three bold groups with counts, one line per message, and the last line "Nothing 
 > **Reply today (2)**
 >
 > - Priya Nair: asks you to approve the weekend overtime list before the dock review.
-> - Brightline Freight: wants to move Thursday's delivery window, answer by end of day.
+> - Bluewater Freight: wants to move Thursday's delivery window, answer by end of day.
 >
 > **Can wait (2)**
 >
@@ -364,7 +364,7 @@ Three bold groups with counts, one line per message, and the last line "Nothing 
 >
 > Nothing was sent, moved or deleted.
 
-**Change it.** Keep using it for two more days. Write down one thing it gets wrong, then fix that one thing. For example:
+**Change it.** Keep using it for two more days. Write down one thing it gets wrong, then fix that one thing. To improve this skill, change one thing at a time and run it on the same three days of mail, as in [Chapter 2](#ch-02-skills-and-a-second-brain). For example:
 
 - "Update my email triage skill. Put anything from family, or from anyone I'm meeting this week, at the top of its group."
 - "Update my email triage skill. For each reply-today item, add a one-line suggested reply that I could send. Show it in the chat only. Never save it as a draft."

@@ -9,7 +9,7 @@ label: app-f-install-troubleshooting
 
 All people, companies and data in this appendix are invented.
 
-Each entry covers one session's setup. Mac steps come first, with the Windows difference in parentheses or on a line that starts "Windows:". Screens change. If a screen differs from what is written here, follow the screen.
+Each entry covers one session's setup, with labels the chapters link to: [](#app-f-session-1-setup), [](#app-f-session-2-setup), [](#app-f-session-3-setup) and [](#app-f-session-4-setup). Mac steps come first, with the Windows difference in parentheses or on a line that starts "Windows:". Screens change. If a screen differs from what is written here, follow the screen.
 
 (app-f-session-1-setup)=
 ## Session 1 setup: install and troubleshooting
@@ -141,7 +141,7 @@ If the folder will not connect, use the fallback in [](#app-a-todo): keep the li
 
 | What happens | Try this |
 |---|---|
-| The skills page is missing, or skills are greyed out | Open **Settings**, then **Capabilities**, and turn on **Code execution and file creation** (newer layout: **Create and edit files**). |
+| The skills page is missing, or skills are grayed out | Open **Settings**, then **Capabilities**, and turn on **Code execution and file creation** (newer layout: **Create and edit files**). |
 | Claude does not use a skill | Check that the skill is listed under **Your plugins** on the Plugins page. Check its description says clearly when to use it. Say what you want more directly, for example "Use my to-do skill." |
 | A skill will not upload | The usual causes: the ZIP file is too big, the folder's name does not match the skill's `name`, there is no `SKILL.md` file in the folder, or the name or description contains characters that are not allowed. A skill name may use only lowercase letters, numbers and hyphens. A description may be at most 200 characters. |
 | You cannot see **Always ask** | It is rolling out in stages. Choose **Needs approval** instead, and keep the message box on **Manual**. |
@@ -157,5 +157,65 @@ If the folder will not connect, use the fallback in [](#app-a-todo): keep the li
 :class: tip
 Open [Claude](https://claude.ai) and go to your connectors. Pick one you have connected and read its list of tools, one tool at a time. Notice any tool that sends, changes or deletes and is set to **Always allow**. Set it back to **Always ask**, because the setting is the lock and the pop-up is only the question.
 :::
+
+---
+
+(app-f-session-2-setup)=
+## Session 2 setup: Claude in Chrome, GitHub and cloud sessions
+
+This entry covers Claude in Chrome, your GitHub repository, the Claude GitHub app and cloud sessions. All of it runs in a browser or the phone app, so it is the same on a Mac and on Windows. The steps themselves are in [Chapter 2](#ch-02-skills-and-a-second-brain).
+
+**Claude in Chrome**
+
+| What happens | Try this |
+|---|---|
+| Claude in Chrome will not install | Use Google Chrome. The extension does not work in other browsers, including other Chromium browsers, or on phones. It also needs a paid plan. |
+| The panel keeps working without asking | Click the permission menu on the panel's message box and choose **Manually approve**. Never choose **Skip all approvals**. An older panel may say **Ask before acting**. |
+
+**GitHub, cloud sessions and the repository**
+
+| What happens | Try this |
+|---|---|
+| Claude does not see my repository | The GitHub app was probably installed on a different repository. On GitHub, click your profile picture, then **Settings**, **Applications**, **Installed GitHub Apps** and **Configure** next to the Claude app. Under **Repository access**, add `second-brain`. Then start a new session. |
+| A private repository will not open | The Claude GitHub app must be installed on it. Install it from the same **Configure** page. Choose **Only select repositories** and pick the one repository. |
+| A session fails to start on a new repository | Cloud sessions need a repository with at least one file in it. Add a README when you create it. |
+| A session's changes are missing | Ask Claude to commit and push, then open the diff view again. |
+| An idle cloud session expired | Reopen it from claude.ai/code. The conversation comes back. |
+| The researcher cannot open web pages | The session is in the **Default** environment, which reaches only a short list of sites. Start it in the **Research** environment: at claude.ai/code, click the environment selector, choose **New environment**, name it **Research**, click **Network access**, choose **Full** and click **Add environment**. |
+| Claude does not list my agent | Check on GitHub that the file is in `.claude/agents/` and that you merged the pull request. Then start a new session, because a session loads its agents when it starts. |
+| Claude does not use my CLAUDE.md | In the session, type `/context` and look for CLAUDE.md under **Memory files**. If it is not there, check that the file is named `CLAUDE.md`, sits at the top of the repository and has been merged. |
+
+(app-f-session-3-setup)=
+## Session 3 setup: agents, plugins and keys
+
+This entry covers the critic and the rest of the team, the sample plugins and a key for the image creator. The steps are in [Chapter 3](#ch-03-the-team), [](#app-b-sample-agents) and [](#app-c-sample-plugins).
+
+| What happens | Try this |
+|---|---|
+| Claude says the critic does not exist | Check on GitHub that `critic.md` is in `.claude/agents/`, which means the pull request was merged. Then start a new session. |
+| A plugin's agents are grayed out | Agents and hooks in a plugin run only in Cowork and Claude Code. In a plain chat they are grayed out. If your message box shows **Chat** and **Cowork**, choose **Cowork**. |
+| A cloud session does not use a plugin's agents | A cloud session uses the agent files in your repository's `.claude/agents/` folder, not the plugins you added in the desktop app. Save the agent files in the repository, as in [How to add any agent](#app-b-add). |
+| The app cannot find a plugin's manifest | Ask Claude to make the zip again with the plugin's files at the top level of the zip, and upload that. See [](#app-c-add). |
+| Two copies of a skill are listed | You added the same skill on its own and inside a plugin. Remove one from its **...** menu in **Plugins**. |
+| The orchestrator cannot start its agents | Use the full names, such as `research-desk:researcher`. Ask Claude: "Change the orchestrator's tools line to use the full names." The orchestrator file is optional: Chapter 3 works without it. |
+| The image creator says a variable is empty | It needs `IMAGE_API_KEY`, `IMAGE_MODEL` and `IMAGE_API_URL`. Set them yourself, in your own terminal, before you start Claude Code from that same window. Do not paste the key into a chat. |
+| I pasted a key into a chat or a file | Treat it as lost. Delete it on the service's website and make a new one. Deleting the message does not make it secret again. |
+
+(app-f-session-4-setup)=
+## Session 4 setup: deny rules, hooks and notifications
+
+This entry covers the settings file, deny rules and hooks. The steps are in [Chapter 4](#ch-04-guardrails). After you change `.claude/settings.json` in a cloud session, merge the change and start a new session before you test it.
+
+| What happens | Try this |
+|---|---|
+| A deny rule does not block | Check three things in order. The rule must start with `./`, as in `Read(./Private/**)`. It must sit under `deny`, not `allow`. And it must be merged into the repository, then tested in a new session. If Claude reached the file with a script, the rule held for its file tools: tell it to stop when refused. |
+| A rule or hook does nothing at all | Start the session at claude.ai/code, not as a thread inside a Claude project. Project threads skip the repository's rules and hooks. |
+| Claude Code ignores my settings file | One missing comma stops the whole file from loading. Ask Claude to show you the finished file and check the commas. |
+| A hook does not fire | Merge it and start a new session. Check that the command starts with `bash`, as in `bash "$CLAUDE_PROJECT_DIR"/.claude/hooks/protect-files.sh`, and that the folder name in the script matches yours. Test it on a file Claude may read, such as `Locked/decoy.txt`, not on the Private folder: the deny rule stops Claude there before the hook gets its turn. |
+| Every edit is blocked, not only the protected ones | `jq` is missing, or the script has a typo. Ask Claude to check for `jq`. |
+| A notification hook is silent on a Mac | The Script Editor app is not allowed to notify you. Open **System Settings**, then **Notifications**, find **Script Editor** and turn on **Allow Notifications**. |
+| `/permissions` or `/hooks` does nothing | These are for Claude Code on your own computer, in a terminal. In a cloud session, open `.claude/settings.json` in the merged change and read it there. |
+| I am on Windows | Use the deny rule and the protect-files hook in a cloud session, where they run as written. |
+| `/usage` does not answer in a cloud session | Open **Settings**, then **Usage** in the Claude app. |
 
 ---

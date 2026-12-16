@@ -44,17 +44,17 @@ Sunday night, forty-one emails. Install Claude, talk instead of typing, connect 
 
 :::{card} Chapter 2: Skills and a second brain
 :link: ./chapters/ch02-skills-and-a-second-brain.md
-Coming soon. Better skills, a private place for your notes, and your first agents.
+Is your email skill as good as it will ever be? Sharpen it, give Claude a private second brain for your notes, and meet your first two agents.
 :::
 
 :::{card} Chapter 3: The team
 :link: ./chapters/ch03-the-team.md
-Coming soon. A small team of agents, with a critic that checks their work.
+Who decides which helper gets which job? Build a small team, add a critic on a different model, and run your first full loop.
 :::
 
 :::{card} Chapter 4: Guardrails
 :link: ./chapters/ch04-guardrails.md
-Coming soon. Permissions, limits and cost, and a playbook for keeping control.
+Who decides whether Claude may send that message? Fence off what matters, watch your limits, and run one real job from start to finish.
 :::
 
 :::{card} Appendices
