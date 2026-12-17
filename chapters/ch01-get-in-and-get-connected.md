@@ -226,6 +226,8 @@ Claude desktop app, on the Mac, checked December 2026. Look at the **Create and 
 :::
 ::::
 
+An **artifact** is anything Claude makes that you would put in front of someone: a document, a deck, a table, a dashboard or a small tool. File creation is what lets Claude make one in a chat. It opens beside the chat, where you can change it, come back to it and share it. Claude keeps every artifact you make in **Your library**, on the web and in the desktop app.
+
 ::::{admonition} Steps: Set the permission to Manual
 :class: note
 **What you need**
@@ -254,6 +256,32 @@ Claude, on the web, checked December 2026. Look at the **Permission mode** menu,
 ::::
 
 New chats can start in **Auto**. The menu describes it as "Claude runs on its own and pauses to ask if anything looks unsafe." In Auto, Claude keeps working without stopping to ask, and an automated check reviews most actions before they run. That check can miss risky actions. In Manual, Claude asks before it uses a tool, except tools you set to **Always allow** in the Connect stop, so Manual is the right choice while you are learning. The setting can differ between the web and the desktop app (the picture in the Talk stop shows **Auto** in the app), so check it in the app you use.
+
+One more switch lives only in the desktop app. **Computer use** lets Claude work the apps on your computer, clicking and typing the way you would, when no connector reaches them. Claude tries a connector first, then a browser, and your screen last, because the screen is the slowest way. It asks before it uses each app. Once you allow an app, Claude can keep using it in that chat until two hours pass without use, or 24 hours at most.
+
+::::{admonition} Steps: Turn on computer use
+:class: note
+**What you need**
+
+- The Claude desktop app, updated to the latest version from [claude.com/download](https://claude.com/download).
+
+**Do this**
+
+1. Open **Settings** and click **Capabilities**.
+2. Find the **Computer use** section. (Older Settings layout: click **System** and look under **This computer**.)
+3. Turn on **Enable computer use**. On some accounts it is already on.
+4. The first time Claude wants an app, it asks you. Read the app's name before you allow it.
+
+On Windows, Anthropic's help page gives the same route in the Windows desktop app.
+
+**You should see**
+
+The **Enable computer use** switch turned on in the **Computer use** section.
+::::
+
+:::{warning}
+Allow only apps you would let a new assistant sit at. Never allow banking, health or government apps, or apps that hold other people's private details, such as client or employee records. Close anything private before you start: Claude takes screenshots of the apps you allow, and they are saved with the chat. Through an app you allow, Claude can change or delete files outside the folders you connected. Its safeguards are not perfect, so watch what it does, especially at first. To stop it, click **Stop** in the chat. To turn computer use off, turn off **Enable computer use** in the same place.
+:::
 
 ### Models and effort
 
@@ -697,6 +725,10 @@ If Claude does not use the skill on its own, check that it appears under **Your 
 
 The draft replies in your improved skill stay in the chat. Nothing is saved, sent or deleted in your mailbox, and sending still asks first.
 
+**If you do a job more than once, make it a skill.** That is the habit this book builds. The second time you explain the same job to Claude, stop and say: "Turn what we just did into a skill."
+
+Keep your skills tidy from the first one, the way you keep a recipe box: one job per skill, a name that says the job, and a description that says when to use it. The **Skills** filter on your Plugins page is your skill list. Once a week, read down the list, improve the skill that let you down, and delete the one you no longer use. Chapter 3 shows how to pack related skills into a plugin.
+
 You now own a skill you built by asking, and the practice tasks below build three more.
 
 ---
@@ -706,7 +738,7 @@ You now own a skill you built by asking, and the practice tasks below build thre
 
 - **Sign in.** You have Claude Pro and the desktop app, on a personal account on a computer you own, and you wrote down your three things.
 - **Talk.** Wispr Flow lets you speak your prompts. A long, messy, spoken request usually beats a short, typed one.
-- **Take the tour.** You turned on file creation, set the permission to Manual if your screen has that setting, chose a model and an effort level, and know that a new task gets a new chat.
+- **Take the tour.** You turned on file creation and computer use, set the permission to Manual if your screen has that setting, chose a model and an effort level, and know that a new task gets a new chat.
 - **Add a project and connect.** Your Home Base project knows you, and your email and two or three more tools are connected. Reading may run freely. Sending, deleting and changing ask you first.
 - **First skill.** You turned a real job into a skill, ran it, and improved it.
 
@@ -723,7 +755,7 @@ Use Wispr Flow for every prompt. Each skill below uses the same method: describe
    Sample: [Daily brief skill](#app-a-daily-brief).
 3. Run your email triage skill on two more days, and write down one thing it gets wrong.
    Sample: [Email triage skill](#app-a-email-triage).
-4. Pick the one of your three things that comes up most often, describe it to Claude the way you would explain it to a new assistant, and build a skill for it. Run it at least twice on real work and improve it once.
+4. Pick the one of your three things that comes up most often, describe it to Claude the way you would explain it to a new assistant, and build a skill for it. Run it at least twice on real work and improve it once. Use the real file from that job, such as the spreadsheet or document you work from: put a copy in your Claude Files folder, add that folder to the chat with **Project or folder**, and name the file in your request. Ask for the result in the shape you hand on, such as a one-page document or a table, and Claude may open it beside the chat as an artifact. If the file is from work, check your employer's rules first and remove client and employee details from the copy.
    Sample: [First work skill](#app-d-first-work-skill).
 5. Create a free GitHub account at github.com with your personal email, keep the password in your password manager and never in Claude, and turn on two-factor authentication when GitHub offers it.
    Sample: [Session 1 setup help](#app-f-session-1-setup).
@@ -739,6 +771,12 @@ Pro plan
 
 Wispr Flow
 : A small app that turns your voice into text in any app, including Claude.
+
+Artifact
+: Anything Claude makes that you would put in front of someone, such as a document, a deck or a dashboard, which opens beside the chat.
+
+Computer use
+: A desktop app capability, switched on in Settings, that lets Claude click and type in the apps on your computer, asking before it uses each one.
 
 Model
 : One of Claude's versions, such as Opus, Sonnet or Haiku, each with a different mix of strength and speed.

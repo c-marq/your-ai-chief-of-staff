@@ -14,12 +14,14 @@ Every term the Introduction and Chapters 1 to 4 define, in alphabetical order. E
 | **Agent** | A helper with its own instructions and workspace that does one job and sends back only the result. | Introduction |
 | **Agent recommender** | An agent, or a single request, that interviews you and proposes the agents your work needs, with a reason for each. | Chapter 3 |
 | **API key** | A secret string that lets a program use a paid service for you, and which works like a password that spends money. | Chapter 3 |
+| **Artifact** | Anything Claude makes that you would put in front of someone, such as a document, a deck or a dashboard, which opens beside the chat. | Chapter 1 |
 | **Branch** | A side copy of a repository where changes wait until you accept them. | Chapter 2 |
 | **Capstone** | One real job of yours run from start to finish by your whole team, with your guardrails switched on. | Chapter 4 |
 | **Claude in Chrome** | A browser extension that lets Claude read, click and move through websites in your own Chrome, alongside you. | Chapter 2 |
 | **CLAUDE.md** | A short file at the top of a repository that Claude reads at the start of every session, to learn who you are and how you want it to work. | Chapter 2 |
 | **Cloud session** | A Claude Code session that runs on Anthropic's computers instead of yours, and keeps running when your laptop is closed. | Chapter 2 |
 | **Compaction** | Claude summarizing the earlier part of a long session to make room, which keeps the gist and loses detail. | Chapter 4 |
+| **Computer use** | A desktop app capability, switched on in Settings, that lets Claude click and type in the apps on your computer, asking before it uses each one. | Chapter 1 |
 | **Connector** | A link that lets Claude use one of your apps for you, with permissions you control. | Chapter 1 |
 | **Context window** | Claude's working memory for one chat, holding your messages, files, connector results and Claude's replies. | Chapter 1 |
 | **Creator** | An agent that makes the thing you asked for, such as a plan or a draft, and saves it as a file. | Chapter 2 |

@@ -98,6 +98,12 @@ Claude desktop app, on the Mac, checked December 2026. Taken on a Max plan; Pro 
 [Appendix A](#app-a-email-triage) prints the full email triage skill, with the two locks that make it safe: the text of the skill, and the permissions on your email connector.
 :::
 
+### Record a skill on a Mac
+
+On a Mac, you can also show Claude a job instead of describing it. Anthropic's help page puts **Record a skill** in Cowork in the Mac desktop app, not in chat. In the older layout, choose **Cowork** first. Then click **+** in the message box and choose **Record a skill**, or go to your skills, click **Add**, then **Record your screen**. In the newer layout, look for **Record a skill** under **+**. If it is not there, describe the job in a chat instead. Click **Start recording**, do the job the way you always do, and say out loud what you are doing and why: "I open the overtime report, add up each person's hours, and flag anyone over ten." Click **Done**, or **Discard** to throw the recording away. Claude reviews the recording and proposes a skill, or a change to a skill you already have. Expand **Content** on the card and read it before you click **Save** or **Update**.
+
+A recording can run for up to about ten minutes. It captures everything on your screen and everything you say, so close anything private first and never type a password while it runs. Afterwards, Claude keeps a set of screenshots from the recording in the task it starts. Deleting that task removes them. The first time, your Mac asks for Accessibility and Screen recording permissions. Recording is not available on Windows. There, describe the job in a chat as you did in Chapter 1.
+
 :::{admonition} Try This
 :class: tip
 Open [Claude](https://claude.ai) and pick the skill you use most. Tell Claude what it got wrong the last time you used it, and ask for the smallest change that fixes it. Notice how small the right fix is. **Better skills come from many small fixes, not one big rewrite.**
@@ -167,13 +173,15 @@ Claude in Chrome can capture what is on the screen in the tabs it works in. So: 
 - **Pages where one click cannot be undone.** Buying, sending, deleting, submitting, posting, accepting terms.
 - **Client files, employee records and other people's private details.**
 - **Sign-in pages.** You sign in yourself. Never ask Claude to type a password.
-- **Any page you would not want stored.** The side panel conversation, with what Claude saw, is saved to your Claude history.
+- **Any page you would not want stored.** In the newer side panel, the conversation, with what Claude saw, is saved to your Claude history.
 
 A page can also hide orders meant for an AI. Treat what a page says as information, never as an order. If Claude starts opening sites you did not expect, or asks for private details, stop the task.
 
 ### Good first jobs
 
 Start with read-only work on public pages, such as comparing three venues in a table. After a few go well, let Claude fill in a form, but stop before the last button. **You press the final button, always.**
+
+The habit from Chapter 1 holds in the browser too. When you catch yourself doing the same browser job a second time, ask Claude in the side panel to turn it into a skill. This works in the newer side panel, which saves its conversations to your Claude history, and a skill you save there runs in the desktop app as well. The newer panel reaches Pro accounts in stages. In the older, classic panel, save the request as a shortcut instead, and type "/" in the panel to use it again.
 
 :::{admonition} Try This
 :class: tip
