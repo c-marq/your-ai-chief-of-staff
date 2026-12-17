@@ -100,7 +100,7 @@ Claude desktop app, on the Mac, checked December 2026. Taken on a Max plan; Pro 
 
 ### Record a skill on a Mac
 
-On a Mac, you can also show Claude a job instead of describing it. You do the job once while Claude records your screen and your voice, and Claude writes the skill. **Record a skill** sits in the **+** menu of the message box in the Mac desktop app.
+On a Mac, you can also show Claude a job instead of describing it. You do the job once while Claude records your screen and your voice, and Claude writes the skill.
 
 :::{figure} ../images/ch02-record-a-skill-menu.png
 :label: fig-ch02-record-a-skill-menu
@@ -108,7 +108,7 @@ On a Mac, you can also show Claude a job instead of describing it. You do the jo
 :width: 60%
 :align: center
 
-Claude desktop app, on the Mac, checked December 2026. Taken on a Max plan; Pro may differ. Look at **Record a skill**, fourth in the menu, after **Upload**, **Drive and artifacts** and **Add folder**. The rest of the page was cut.
+Claude desktop app, on the Mac, checked December 2026. Taken on a Max plan; Pro may differ. Look at **Record a skill**, fourth in the **+** menu. The rest of the page was cut.
 :::
 
 :::{figure} ../images/ch02-record-capture-bar.png
@@ -542,7 +542,7 @@ color: purple
 ---
 ```
 
-Three things to take from it. The **description** is how Claude decides when to hand work to this agent, so keep it short and careful. The **tools** line limits what the agent may use, so a researcher can read and search but cannot change your files. And **model** sets which Claude does this job, which is how you keep a team inside a Pro plan's limits. **Effort** sets how hard that model thinks, from low to max.
+Three things to take from it. The **description** is how Claude decides when to hand work to this agent, so keep it short and careful. The **tools** line limits what the agent may use, so a researcher can read and search but cannot change your files. And **model** sets which Claude does this job, which is how you keep a team inside a Pro plan's limits: if you hit them, change an agent's `model: opus` to `model: sonnet`. **Effort** sets how hard that model thinks, from low to max.
 
 A cloud session loads the agents in your repository's `.claude/agents/` folder, not ones kept only on your computer.
 
@@ -657,7 +657,7 @@ The creator makes the thing: a plan, a draft, a summary. Its first job is a plan
 :class: note
 **What you need**
 
-- A copy of today's to-do list in the repository, as `notes/todo.md`. Your to-do skill still keeps the real list; the plan works from this copy, so copy it again before each weekly plan. To make the copy, open `todo.md` in your Claude Files folder, copy all of it, and in a cloud session ask Claude to create `notes/todo.md` with exactly that text.
+- A copy of today's to-do list in the repository, as `notes/todo.md`. Your to-do skill still keeps the real list, so copy it again before each weekly plan. To make the copy, open `todo.md` in your Claude Files folder, copy all of it, and in a cloud session ask Claude to create `notes/todo.md` with exactly that text. Then ask for a pull request and merge it: the creator sees the copy only after the merge.
 
 **Do this**
 

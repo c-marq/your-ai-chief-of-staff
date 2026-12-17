@@ -433,11 +433,11 @@ A key belongs in a place made for secrets, and the agent gets it only at the mom
 - **On your computer**, in the password manager or the keychain your computer already has, or in an environment variable you set in your own terminal before the session starts, as the sample image creator does. Never in a note, and never in a file in your second brain.
 - **In a cloud session**, as a **network secret**. This is a setting on the cloud environment where your session runs. The screen puts it in one line: "Requests to the hosts you add go through a proxy that adds the secret." The key is kept outside the session's machine and added only to requests for the websites you list, so the agent can use it without ever seeing it. It is available on Pro and higher plans. Once saved, the value cannot be viewed again.
 
-The second way is the safer one for a team: the agent can use the key but never read it, because the key never enters the session. The sample image creator in Appendix B uses the first way, on your own computer.
+The second way is the safer one for a team: the agent can use the key but never read it, because the key never enters the session. The sample image creator in Appendix B uses the first way, on your own computer. It does not run in a cloud session at claude.ai/code: there it stops and tells you its key and settings are missing.
 
 To add a network secret, when you have a key and a reason:
 
-1. At claude.ai/code, open a session in the environment, for example **Research**, and click the gear icon beside the environment's name in the panel on the right. **Edit cloud environment** opens.
+1. At claude.ai/code, open a session in the environment, for example **Research**, and click the gear icon beside the environment's name in the panel on the right. **Edit cloud environment** opens. Do not click **Archive environment** on that screen.
 2. Click **Network secrets**, then **Add secret**. The dialog says: "Create an account for Claude, enter its secret, and choose where it applies."
 3. Choose the **Secret type**, such as **Bearer**.
 4. Under **Allowed websites**, type the one website the key is for. To cover its subdomains, start with `*.`, as in `*.example.com`. **Path prefixes (optional)** narrows it further, such as `/api/v1/`; leave it empty to allow the whole site.

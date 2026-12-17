@@ -113,7 +113,7 @@ A connector you add later starts with its own defaults, so open its **Permission
 
 ### Folders, Claude in Chrome and the modes in Claude Code
 
-In the Claude desktop app, the folders Claude may use are the ones listed under **Settings**, **Desktop app**, **Trusted folders**, **Manage**. Trust a folder only when you want Claude to read and change what is in it and in every folder inside it. A folder with private files should not be in that list, and should not sit inside a folder that is.
+In the Claude desktop app, the folders Claude may use are the ones listed under **Settings**, **Desktop app**, **Trusted folders**, **Manage** (checked on a Mac; Windows may differ). Trust a folder only when you want Claude to read and change what is in it and in every folder inside it. A folder with private files should not be in that list, and should not sit inside a folder that is.
 
 The same habit covers Claude in Chrome from Chapter 2. Check the sites you have let it use. To see them, click the Claude icon in Chrome, then the three dots at the top right of the side panel, then **Extension settings**, and look under **Your approved sites**. Revoke any you no longer need, and keep its **Permission mode** on **Manual**, as in Chapter 2.
 
@@ -514,7 +514,7 @@ What is the one job of yours that would make you say, "That was worth the whole 
 
 A capstone is one real job, from your own work, run by your whole team from start to finish, with your guardrails visibly holding. **A team you can trust is one you have watched stay inside the lines.** Your team is not finished when this job is.
 
-Dana Reyes, from Chapters 2 and 3, picked this job: the weekly operations status note for her director, Elena Cortez. Every week she pulls figures from three places, drafts a one-page note and checks it against last week. It takes about an hour. She chose a repeating one with a clear result, which is the right kind. Choose yours the same way.
+Dana Reyes picked this job: the weekly operations status note for her director, Elena Cortez. Every week she pulls figures from three places, drafts a one-page note and checks it against last week. By hand, it takes her about an hour.
 
 ### Choose the job and fence it
 
@@ -526,16 +526,17 @@ Pick yours from the three things you named in Chapter 1, or from your failure lo
 :class: note
 **What you need**
 
-- Your team from Chapters 2 and 3: the researcher, the creator, the prompt engineer and the critic, with your roster in `CLAUDE.md`. Your main conversation is the orchestrator.
+- Your team: the researcher, the creator, the prompt engineer and the critic, with your roster in `CLAUDE.md`. Your main conversation is the orchestrator.
 - Your connector review card, one deny rule and one hook from this chapter.
 - Your playbook card.
-- About an hour, and room in your five-hour limit.
+- Time for steps 1 to 10 in one sitting, and room in your five-hour limit. Steps 11 and 12 can wait, in the same session.
+- A cloud session or Claude Code on your computer. Rules and hooks in your repository hold in both; those in your home folder, like the notification hook, work only on your computer.
 
 **Do this**
 
 1. Write the job on one line, in the form "I need a [deliverable] for [who], by [when], using [which sources]." Dana's reads: "I need the weekly operations status note for my director by noon on Friday, using last week's note, the order spreadsheet and the team's updates."
 2. Name the one thing to protect, and make sure a guardrail covers it: a deny rule for a folder, **Always ask** on a tool, or a hook for a file. Test the guardrail with a decoy before you begin, the way you did earlier in this chapter.
-3. Start a new session on your second brain in **Plan** (a cloud session, or Claude Code on your own computer), and run the **start** of your playbook: the right connectors on, `/usage` or **Settings**, **Usage** checked, and your last wrap-up note read. If the session cannot reach your email, paste or save into the repository only what the job needs.
+3. Start a new session on your second brain in **Plan**, and run the **start** of your playbook: the right connectors on, `/usage` or **Settings**, **Usage** checked, and your last wrap-up note read. If the session cannot reach your email, paste or save into the repository only what the job needs.
 4. Brief the orchestrator by voice. Give it the job line from step 1, the thing to protect and the deliverable you want back. Ask it to show you which agents it will use and in what order before it starts, to stop after the researcher's brief and again after the critic's list, and to wait for your go each time.
 5. Read the plan. Fix anything wrong with **Revise…**, then choose **Accept** from the arrow beside **Accept and use auto mode**.
 6. Let the researcher gather the facts and return a sourced brief. When it stops, read the brief, then say go.

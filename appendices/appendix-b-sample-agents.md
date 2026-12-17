@@ -606,9 +606,10 @@ The key is never in this file, in a chat message, in a note or in the project fo
 
 1. Create the key on the service's own website, yourself. Do not paste it into Claude.
 2. Copy the image model's name and the service's address from the service's documentation.
-3. Open a terminal. On a Mac, type `read -s IMAGE_API_KEY && export IMAGE_API_KEY`, press Return, paste the key (nothing shows as you paste) and press Return. Then type `export IMAGE_MODEL=` followed by the model name, and `export IMAGE_API_URL=` followed by the address. On Windows, in PowerShell, type `$env:IMAGE_API_KEY = Read-Host "Key"`, press Return and paste the key, then set `$env:IMAGE_MODEL = "` and `$env:IMAGE_API_URL = "` with the values and the closing quote. These last only for that window. Do not save the key in a file.
-4. Save the agent text above as `image-creator.md`, as in [How to add any agent](#app-b-add).
-5. Start Claude Code from the same window. Ask for one picture and check the agent asks you to confirm before it calls.
+3. Open a terminal. On a Mac, type `read -s IMAGE_API_KEY && export IMAGE_API_KEY` and press Return. The cursor now waits on an empty line. If the prompt comes back instead, do not paste; type the line again. Paste the key on the empty line (nothing shows as you paste) and press Return. Then type `export IMAGE_MODEL=` followed by the model name, and `export IMAGE_API_URL=` followed by the address. On Windows, in PowerShell, type `$s = Read-Host "Key" -AsSecureString` and press Return. Paste the key (stars show in its place) and press Return. Then type `$env:IMAGE_API_KEY = (New-Object System.Net.NetworkCredential("", $s)).Password` and press Return, then `Remove-Variable s`. This works in Windows PowerShell and in PowerShell 7. Then set `$env:IMAGE_MODEL = "` and `$env:IMAGE_API_URL = "` with the values and the closing quote. These last only for that window. Do not save the key in a file.
+4. Empty the clipboard, so a later paste cannot drop the key into a chat. On a Mac, type `pbcopy < /dev/null`. On Windows, type `Set-Clipboard -Value " "`, which replaces the key with a space. If the key's characters showed on screen when you pasted, the prompt was not waiting for it: the key may now be in the terminal's history, so delete it on the service's website, make a new one and start again at step 1.
+5. Save the agent text above as `image-creator.md`, as in [How to add any agent](#app-b-add).
+6. Start Claude Code from the same window. Ask for one picture and check the agent asks you to confirm before it calls.
 
 **You should see**
 
