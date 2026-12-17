@@ -226,7 +226,7 @@ Claude desktop app, on the Mac, checked December 2026. Look at the **Create and 
 :::
 ::::
 
-An **artifact** is anything Claude makes that you would put in front of someone: a document, a deck, a table, a dashboard or a small tool. File creation is what lets Claude make one in a chat. It opens beside the chat, where you can change it, come back to it and share it. Claude keeps every artifact you make in **Your library**, on the web and in the desktop app.
+An **artifact** is anything Claude makes that you would put in front of someone: a document, a deck, a table, a dashboard or a small tool. It opens beside the chat, where you can change it, come back to it and share it. Claude keeps every artifact you make in **Your library**, on the web and in the desktop app.
 
 ::::{admonition} Steps: Set the permission to Manual
 :class: note
@@ -268,16 +268,35 @@ One more switch lives only in the desktop app. **Computer use** lets Claude work
 **Do this**
 
 1. Open **Settings** and click **Capabilities**.
-2. Find the **Computer use** section. (Older Settings layout: click **System** and look under **This computer**.)
-3. Turn on **Enable computer use**. On some accounts it is already on.
-4. The first time Claude wants an app, it asks you. Read the app's name before you allow it.
+2. Scroll to the **Computer use** section. (Older Settings layout: click **System** and look under **This computer**.)
+3. Turn on **Enable computer use**. On some accounts it is already on. Leave the settings under it as they are for now.
 
 On Windows, Anthropic's help page gives the same route in the Windows desktop app.
 
 **You should see**
 
-The **Enable computer use** switch turned on in the **Computer use** section.
+:::{figure} ../images/ch01-computer-use-switch.png
+:label: fig-ch01-computer-use-switch
+:alt: Claude desktop Settings open at Capabilities. The Computer use section shows Enable computer use switched on, with three settings under it: unhide apps, how Claude uses the apps you allow (set to Full control), and denied apps.
+:width: 80%
+:align: center
+
+Claude desktop app, on the Mac, checked December 2026. Taken on a Max plan; Pro may differ. Look at the **Enable computer use** switch, turned on. Under it, **How Claude uses the apps you allow** is set to **Full control** on this account, which takes over your screen; press Esc to stop. **Background**, the default on macOS 15 or later, lets you keep working while Claude runs. A half-hidden row above **Speed** was cut.
+:::
 ::::
+
+The first time Claude uses computer use, it asks "Let Claude use" and your computer's name: click **Continue**, or **Not now**. Then, for each app, a card names the app and the access it gets, with **Decline** and **Allow for this session**. Read the app's name and its access before you allow it.
+
+:::{figure} ../images/ch01-computer-use-app-prompt.png
+:label: fig-ch01-computer-use-app-prompt
+:alt: A permission card in the chat asking to use the Calculator app on this computer, with a Full access tag, a note on what full access allows and how long it lasts, and Decline and Allow for this session buttons. The computer's name is blanked.
+:width: 70%
+:align: center
+
+Claude desktop app, on the Mac, checked December 2026. Taken on a Max plan; Pro may differ. Asked to work out 1,284 × 12 in the Calculator app, Claude shows this card. Look at the access line under the app's name: full access lets Claude change or delete files without asking first, and the approval lasts up to 24 hours. The computer's name is blanked.
+:::
+
+Computer use does not work in an incognito chat: there, Claude answers that it has no access to apps.
 
 :::{warning}
 Allow only apps you would let a new assistant sit at. Never allow banking, health or government apps, or apps that hold other people's private details, such as client or employee records. Close anything private before you start: Claude takes screenshots of the apps you allow, and they are saved with the chat. Through an app you allow, Claude can change or delete files outside the folders you connected. Its safeguards are not perfect, so watch what it does, especially at first. To stop it, click **Stop** in the chat. To turn computer use off, turn off **Enable computer use** in the same place.

@@ -100,9 +100,55 @@ Claude desktop app, on the Mac, checked December 2026. Taken on a Max plan; Pro 
 
 ### Record a skill on a Mac
 
-On a Mac, you can also show Claude a job instead of describing it. Anthropic's help page puts **Record a skill** in Cowork in the Mac desktop app, not in chat. In the older layout, choose **Cowork** first. Then click **+** in the message box and choose **Record a skill**, or go to your skills, click **Add**, then **Record your screen**. In the newer layout, look for **Record a skill** under **+**. If it is not there, describe the job in a chat instead. Click **Start recording**, do the job the way you always do, and say out loud what you are doing and why: "I open the overtime report, add up each person's hours, and flag anyone over ten." Click **Done**, or **Discard** to throw the recording away. Claude reviews the recording and proposes a skill, or a change to a skill you already have. Expand **Content** on the card and read it before you click **Save** or **Update**.
+On a Mac, you can also show Claude a job instead of describing it. You do the job once while Claude records your screen and your voice, and Claude writes the skill. **Record a skill** sits in the **+** menu of the message box in the Mac desktop app.
 
-A recording can run for up to about ten minutes. It captures everything on your screen and everything you say, so close anything private first and never type a password while it runs. Afterwards, Claude keeps a set of screenshots from the recording in the task it starts. Deleting that task removes them. The first time, your Mac asks for Accessibility and Screen recording permissions. Recording is not available on Windows. There, describe the job in a chat as you did in Chapter 1.
+:::{figure} ../images/ch02-record-a-skill-menu.png
+:label: fig-ch02-record-a-skill-menu
+:alt: The plus menu under an empty message box in the desktop app, open, with Record a skill fourth in the list, just below Add folder.
+:width: 60%
+:align: center
+
+Claude desktop app, on the Mac, checked December 2026. Taken on a Max plan; Pro may differ. Look at **Record a skill**, fourth in the menu, after **Upload**, **Drive and artifacts** and **Add folder**. The rest of the page was cut.
+:::
+
+:::{figure} ../images/ch02-record-capture-bar.png
+:label: fig-ch02-record-capture-bar
+:alt: A dark floating bar with a red dot, the word Capturing and the elapsed time 0:13, a microphone level, and Discard and Done buttons.
+:width: 60%
+:align: center
+
+Claude desktop app, on the Mac, checked December 2026. Taken on a Max plan; Pro may differ. Look at the bar while a recording runs: the time, the microphone, **Discard** and **Done**.
+:::
+
+::::{admonition} Steps: Record a skill
+:class: note
+**What you need**
+
+- The Claude desktop app on a Mac, on a Pro, Max, Ultra or Team plan. Not on Windows.
+- The file for the job open on screen, and nothing private on screen.
+
+**Do this**
+
+1. Click **New**, then **+** in the message box, then **Record a skill**.
+2. A **Record a skill** box opens. Leave the microphone on and click **Start recording**. The first time, your Mac may ask for Accessibility and Screen recording permissions.
+3. Do the job the way you always do, and say out loud what you are doing and why: "I open the overtime report, add up each person's hours, and flag anyone over ten." A bar reading **Capturing** and the time stays on screen while you work.
+4. Click **Done** on the bar, or **Discard** to throw the recording away.
+5. Wait while Claude reviews the recording. It proposes a new skill on a **Save plugin** card, or a change to a skill you already have.
+6. Expand **Content** and read the skill. Then click **Save** (or **Update**), or **Dismiss**.
+
+**You should see**
+
+:::{figure} ../images/ch02-record-skill-proposal.png
+:label: fig-ch02-record-skill-proposal
+:alt: A chat that opens with an automatic message about a recorded demonstration and a Recorded demonstration chip of 48.9 seconds, then a Save plugin card for /overtime-flag-report with its description, Content, Dismiss and Save.
+:width: 80%
+:align: center
+
+Claude desktop app, on the Mac, checked December 2026. Taken on a Max plan; Pro may differ. Look at the **Save plugin** card for **/overtime-flag-report** and its description, written from a 49-second recording. The **Recorded demonstration** chip above it holds the screenshots Claude kept.
+:::
+::::
+
+Claude does more than copy your clicks. For the card above, it checked each total, noticed that the note to the manager was never written, and caught a name misspelled in what was typed. A recording can run for up to about ten minutes. It captures everything on your screen and everything you say, so never type a password while it runs. The recording becomes a chat with a **Recorded demonstration** chip, which keeps a set of screenshots from it; deleting that chat removes them. In the older layout, where the message box shows **Chat** and **Cowork**, choose **Cowork** first, then follow the steps. On Windows, describe the job in a chat as you did in Chapter 1.
 
 :::{admonition} Try This
 :class: tip
