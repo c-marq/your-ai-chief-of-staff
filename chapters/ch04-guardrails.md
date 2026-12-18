@@ -123,7 +123,7 @@ When Claude Code runs on your own computer, in a terminal or in the Code tab of 
 
 One more mode skips almost every permission prompt and safety check. It is meant for locked-down virtual machines, so leave it alone.
 
-An agent's `tools` line is a fence too: your critic has no tool that writes. A plugin can carry hooks, which run as you, so read every plugin before you add it, as Appendix C says.
+An agent's `tools` line is a fence too: your critic has no tool that writes. A plugin can carry hooks, which run as you, so read every plugin before you add it, as Appendix B says.
 
 :::{admonition} Try This
 :class: tip
@@ -609,9 +609,9 @@ Each task below turns a guardrail into a habit on your own work.
 1. Review every connector's **Permissions** tab, fill in your review card, and put a reminder in your calendar to repeat it each time you add a connector.
    Sample: [Email triage skill](#app-a-email-triage), which only reads, and [First work skill](#app-d-first-work-skill) for work.
 2. Write one deny rule for the one folder you would hate Claude to open, and test it with a decoy file.
-   Sample: [Critic](#app-b-critic), whose tools line leaves out every tool that writes.
+   Sample: [Critic](#app-c-critic), whose tools line leaves out every tool that writes.
 3. Write the protective hook for your second brain, test it on the decoy, and describe it in one sentence. If you use Claude Code on your own computer, add the notification hook too.
-   Sample: [Code developer](#app-b-code-developer), whose file says it works only inside the project folder: that is guidance, and a deny rule and a hook make it a guarantee.
+   Sample: [Code developer](#app-c-code-developer), whose file says it works only inside the project folder: that is guidance, and a deny rule and a hook make it a guarantee.
 4. Run the playbook for five working days. Each day, add one line to your failure log, and at the end of the week turn the three most common lines into guardrails.
    Sample: [To-do skill](#app-a-todo), and [First work skill](#app-d-first-work-skill) for work.
 5. Run your capstone job a second time, a week later, and compare the two runs: what took less time, and what the guardrails stopped.

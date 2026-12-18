@@ -529,7 +529,7 @@ This chapter builds three: the **researcher**, the **creator** and the **prompt 
 
 An agent is a plain text file. It lives in the `.claude/agents/` folder of your repository. The top has a short block, called frontmatter, with the agent's name and a one-line description. Below it are the instructions in plain words.
 
-The top of the prompt engineer you will copy from Appendix B looks like this:
+The top of the prompt engineer you will copy from Appendix C looks like this:
 
 ```text
 ---
@@ -548,18 +548,18 @@ A cloud session loads the agents in your repository's `.claude/agents/` folder, 
 
 **Start with the prompt engineer.** Before you write any other agent, copy in the one that writes the instructions for the rest. The **prompt engineer** is an agent whose only job is to write and improve the instructions and the one-line description of other agents.
 
-[Appendix B](#app-b-prompt-engineer) prints a ready-made prompt engineer you can copy as it stands. Chapter 3 explains how it works inside.
+[Appendix C](#app-c-prompt-engineer) prints a ready-made prompt engineer you can copy as it stands. Chapter 3 explains how it works inside.
 
 ::::{admonition} Steps: Add the prompt engineer to your repository
 :class: note
 **What you need**
 
 - A cloud session on your **second-brain** repository, in **Plan** mode.
-- The prompt engineer's text from [Appendix B](#app-b-prompt-engineer).
+- The prompt engineer's text from [Appendix C](#app-c-prompt-engineer).
 
 **Do this**
 
-1. Open the [Appendix B entry for the prompt engineer](#app-b-prompt-engineer) and copy the whole file, from the first line of frontmatter to the end.
+1. Open the [Appendix C entry for the prompt engineer](#app-c-prompt-engineer) and copy the whole file, from the first line of frontmatter to the end.
 2. In a new cloud session, ask:
 
    ```text
@@ -715,13 +715,13 @@ Next comes Chapter 3: you add an orchestrator to run the team and a critic to ch
 ## Practice before the next session
 
 1. Run the researcher and the creator on two real tasks each, and start at least one from your phone. Every run must leave a file in the repository.
-   Sample: [Researcher](#app-b-researcher), [Creator](#app-b-creator), and [First work skill](#app-d-first-work-skill) for work.
+   Sample: [Researcher](#app-c-researcher), [Creator](#app-c-creator), and [First work skill](#app-d-first-work-skill) for work.
 2. Fix one more mistake in a skill, the same way: one mistake, one small change, the same test, and a note of what you changed.
    Sample: [Daily brief skill](#app-a-daily-brief).
 3. Try one Claude in Chrome task on a public page with nothing sensitive on it, and write down the one thing you would not let it do.
    Sample: the list under [Browse with Claude](#sec-ch02-browse) in this chapter.
 4. Read your CLAUDE.md out loud once. Delete one vague line and add one rule you can check.
-   Sample: [Prompt engineer](#app-b-prompt-engineer), whose standard for instructions also suits CLAUDE.md.
+   Sample: [Prompt engineer](#app-c-prompt-engineer), whose standard for instructions also suits CLAUDE.md.
 
 Bring your briefs and plans, the one place an agent got something wrong, and anything that broke.
 

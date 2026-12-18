@@ -181,7 +181,7 @@ You build the critic the way you built your first agents: you describe it, and C
 :width: 80%
 :align: center
 
-GitHub, in a web browser, checked December 2026. Look at **name** critic; **description** "Reviews a draft against its brief and returns a ranked list of problems. Use after the creator, before anything is sent or shared. Reads only. Never rewrites the draft."; **tools** Read, Grep, Glob; **model** opus; **effort** high; and **color** red. Below it, the instructions begin "You are the critic on the user's team. You did not write the draft and you do not defend it." Under **Rules that never change**, one line reads: 'Praise nothing. If the draft is good, say "No Must items" and stop. Do not invent problems to look useful.' The full file is in [Appendix B](#app-b-critic).
+GitHub, in a web browser, checked December 2026. Look at **name** critic; **description** "Reviews a draft against its brief and returns a ranked list of problems. Use after the creator, before anything is sent or shared. Reads only. Never rewrites the draft."; **tools** Read, Grep, Glob; **model** opus; **effort** high; and **color** red. Below it, the instructions begin "You are the critic on the user's team. You did not write the draft and you do not defend it." Under **Rules that never change**, one line reads: 'Praise nothing. If the draft is good, say "No Must items" and stop. Do not invent problems to look useful.' The full file is in [Appendix C](#app-c-critic).
 :::
 ::::
 
@@ -273,7 +273,7 @@ Look at what the critic caught that you would have missed, and what it missed th
 
 ### When a loop goes wrong
 
-A critic that finds nothing on one draft may be right. If it approves every draft, including ones you later find wrong, its standards are too vague: give it a specific standard and an example of something it should have caught. If it sends back a dozen small items, tell the orchestrator to fix only the Must items and show you the rest. Allow at most two fix passes, the limit the orchestrator in Appendix B uses, then you decide, because a team that loops until it is satisfied spends your limits on polish.
+A critic that finds nothing on one draft may be right. If it approves every draft, including ones you later find wrong, its standards are too vague: give it a specific standard and an example of something it should have caught. If it sends back a dozen small items, tell the orchestrator to fix only the Must items and show you the rest. Allow at most two fix passes, the limit the orchestrator in Appendix C uses, then you decide, because a team that loops until it is satisfied spends your limits on polish.
 
 :::{warning}
 Review every deliverable before you act on it. A team of agents makes a draft better, not true. Anything that sends, spends, deletes or posts stays your decision.
@@ -293,7 +293,7 @@ A team that works is worth growing, so the next question is who else should join
 
 How do you know which agents you are missing?
 
-Most people build the agents for jobs they already notice. Claude can do better, because it can read how you work. The **agent recommender** interviews you, reads your skills and notes, and suggests agents with a reason for each. You can run it as one request, as in the steps below, or keep it as an agent file ([Appendix B](#app-b-agent-recommender) prints one). **Ask Claude what team you need before you decide what to build.** Where the idea breaks: a job you never mention will not be on the list.
+Most people build the agents for jobs they already notice. Claude can do better, because it can read how you work. The **agent recommender** interviews you, reads your skills and notes, and suggests agents with a reason for each. You can run it as one request, as in the steps below, or keep it as an agent file ([Appendix C](#app-c-agent-recommender) prints one). **Ask Claude what team you need before you decide what to build.** Where the idea breaks: a job you never mention will not be on the list.
 
 ### Skill or agent?
 
@@ -350,7 +350,7 @@ Once you own three or four agents and a few skills, you want to keep them togeth
 
 A plugin's agents run only in Cowork and Claude Code, not in a plain chat. A cloud session on your second brain uses the agent files in `.claude/agents/`, not a plugin's agents, so keep your team in the repository.
 
-Appendix C holds three sample plugins you can copy: the [home office](#app-c-home-office), the [research desk](#app-c-research-desk) and the [planning desk](#app-c-planning-desk). The research desk packs the researcher, creator and critic from this chapter.
+Appendix B holds three sample plugins you can copy: the [home office](#app-b-home-office), the [research desk](#app-b-research-desk) and the [planning desk](#app-b-planning-desk). The research desk packs the researcher, creator and critic from this chapter.
 
 :::{warning}
 A plugin can include a local connector that runs on your computer with the same permissions as any program you run. Install plugins only from sources you trust, read what a plugin contains before you turn it on, and never install one only because a web page told you to. Chapter 4 covers what an agent or plugin may touch.
@@ -433,7 +433,7 @@ A key belongs in a place made for secrets, and the agent gets it only at the mom
 - **On your computer**, in the password manager or the keychain your computer already has, or in an environment variable you set in your own terminal before the session starts, as the sample image creator does. Never in a note, and never in a file in your second brain.
 - **In a cloud session**, as a **network secret**. This is a setting on the cloud environment where your session runs. The screen puts it in one line: "Requests to the hosts you add go through a proxy that adds the secret." The key is kept outside the session's machine and added only to requests for the websites you list, so the agent can use it without ever seeing it. It is available on Pro and higher plans. Once saved, the value cannot be viewed again.
 
-The second way is the safer one for a team: the agent can use the key but never read it, because the key never enters the session. The sample image creator in Appendix B uses the first way, on your own computer. It does not run in a cloud session at claude.ai/code: there it stops and tells you its key and settings are missing.
+The second way is the safer one for a team: the agent can use the key but never read it, because the key never enters the session. The sample image creator in Appendix C uses the first way, on your own computer. It does not run in a cloud session at claude.ai/code: there it stops and tells you its key and settings are missing.
 
 To add a network secret, when you have a key and a reason:
 
@@ -508,13 +508,13 @@ Next comes Chapter 4: you put the fences around the team, with permissions, rule
 Run the team on two real tasks, and keep a failure log: one line for every failure and surprise. The log opens the next session. Each task below follows the same method: describe the outcome, let the team ask you questions, read the result, then improve one agent.
 
 1. Run one full loop on a real task from your week: research, draft, critic, fix, and your own read. Save the deliverable and the critic's list in your second brain.
-   Sample: [Critic agent](#app-b-critic) and [Research desk plugin](#app-c-research-desk), and [First work skill](#app-d-first-work-skill) for work.
+   Sample: [Critic agent](#app-c-critic) and [Research desk plugin](#app-b-research-desk), and [First work skill](#app-d-first-work-skill) for work.
 2. Run a second loop on a different kind of task, such as a weekly review, and compare what the critic caught with the first loop.
-   Sample: [Planning desk plugin](#app-c-planning-desk).
+   Sample: [Planning desk plugin](#app-b-planning-desk).
 3. Ask the agent recommender for your team, build the two agents you pick, and test each on a real task. Fix one failure through the prompt engineer.
-   Sample: [Agent recommender](#app-b-agent-recommender) and [Prompt engineer](#app-b-prompt-engineer).
+   Sample: [Agent recommender](#app-c-agent-recommender) and [Prompt engineer](#app-c-prompt-engineer).
 4. Write your failure log: a line for every failure, surprise or limit you hit, with the agent and the task. Check **Settings**, then **Usage** before and after each loop.
-   Sample: [Orchestrator](#app-b-orchestrator), whose report ends with a cost note.
+   Sample: [Orchestrator](#app-c-orchestrator), whose report ends with a cost note.
 
 Bring three things to the next session: your roster, your failure log, and the one deliverable that survived a critic.
 

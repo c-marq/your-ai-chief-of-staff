@@ -1,6 +1,6 @@
 ---
 title: "Appendix G: Glossary"
-short_title: "Glossary"
+short_title: "G. Glossary"
 description: "Every term the book defines, in one place, with the chapter that explains it."
 label: app-g-glossary
 ---

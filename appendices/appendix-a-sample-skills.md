@@ -1,6 +1,6 @@
 ---
 title: "Appendix A: Sample skills"
-short_title: "Sample skills"
+short_title: "A. Sample skills"
 description: "Ready-to-use skills for a busy professional's personal second brain, each with the full text, how to add it, a sample run and how to change it."
 label: app-a-sample-skills
 ---

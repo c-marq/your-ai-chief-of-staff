@@ -57,10 +57,51 @@ Who decides which helper gets which job? Build a small team, add a critic on a d
 Who decides whether Claude may send that message? Fence off what matters, watch your limits, and run one real job from start to finish.
 :::
 
-:::{card} Appendices
+<!-- GRID_PLACEHOLDER -->
+::::
+
+## Appendices
+
+::::{grid} 1 1 2 2
+
+:::{card} Appendix A: Sample skills
 :link: ./appendices/appendix-a-sample-skills.md
-Sample skills, agents and plugins with invented data, plus use cases for work, commands and troubleshooting.
+Skills to copy: a to-do list, a daily brief and email triage.
 :::
 
-<!-- GRID_PLACEHOLDER -->
+:::{card} Appendix B: Sample plugins
+:link: ./appendices/appendix-b-sample-plugins.md
+Three plugins that bundle the skills and agents so you add them once.
+:::
+
+:::{card} Appendix C: Sample agents
+:link: ./appendices/appendix-c-sample-agents.md
+The agents from Chapters 2 and 3, each with its full text and how to add it.
+:::
+
+:::{card} Appendix D: Use cases for work
+:link: ./appendices/appendix-d-work-use-cases.md
+A first skill for your own job, and the skills your employer already provides.
+:::
+
+:::{card} Appendix E: Commands and shortcuts
+:link: ./appendices/appendix-e-commands-shortcuts.md
+The keyboard shortcuts, menus and phrases each session uses, Mac and Windows.
+:::
+
+:::{card} Appendix F: Install and troubleshooting
+:link: ./appendices/appendix-f-install-troubleshooting.md
+Setup steps and fixes, Windows and Mac.
+:::
+
+:::{card} Appendix G: Glossary
+:link: ./appendices/appendix-g-glossary.md
+Every term the book defines, A to Z.
+:::
+
+:::{card} Appendix H: Slides
+:link: ./appendices/appendix-h-slides.md
+A PDF slide deck for each chapter.
+:::
+
 ::::

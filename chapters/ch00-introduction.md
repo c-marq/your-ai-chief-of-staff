@@ -150,15 +150,16 @@ Next, what is waiting at the back of the book.
 
 What if you would like to see a finished example before you build your own?
 
-The appendices are that. They are text and code, with no pictures, so you can copy from them. All people, companies and data in them are invented. Appendices A to C are written for a busy professional setting up a personal second brain: a private place where Claude can read your notes, lists and instructions. Appendix D is for work, and E to G are for looking things up.
+The appendices are that. They are text and code, with no pictures, so you can copy from them. All people, companies and data in them are invented. Appendices A to C are written for a busy professional setting up a personal second brain: a private place where Claude can read your notes, lists and instructions. Appendix D is for work, E to G are for looking things up, and H holds a slide deck for each chapter.
 
-- **Appendix A: Sample skills.** Including a to-do skill and a monthly money review.
-- **Appendix B: Sample agents.**
-- **Appendix C: Sample plugins.**
-- **Appendix D: Use cases for work.** Skills and agents for your own job, and the skills your employer's Claude account may already provide.
+- **Appendix A: Sample skills.** A to-do list, a daily brief and email triage.
+- **Appendix B: Sample plugins.** Three plugins that bundle the skills and agents so you add them once.
+- **Appendix C: Sample agents.** The agents from Chapters 2 and 3, ready to copy.
+- **Appendix D: Use cases for work.** A first skill for your own job, and the skills your employer's Claude account may already provide.
 - **Appendix E: Commands and shortcuts.**
 - **Appendix F: Install and troubleshooting,** Windows and Mac.
 - **Appendix G: Glossary,** an A to Z list.
+- **Appendix H: Slides,** a PDF slide deck for each chapter.
 
 If your employer gives you a Claude account, it may already hold skills and plugins built for your team. You find them on the Plugins page in the sidebar. Work accounts get this page in stages, so yours may still say Customize, with separate tabs for skills, connectors and plugins. On the Plugins page, Your plugins shows the plugins from your organization and any shared with you. On Customize, open the Plugins tab and look under Shared with you. To use a skill, click the plus button in a chat, or type a forward slash, and pick it from the list. Appendix D shows how to pick one.
 

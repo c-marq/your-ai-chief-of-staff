@@ -1,6 +1,6 @@
 ---
 title: "Appendix D: Use cases for work"
-short_title: "Use cases for work"
+short_title: "D. Use cases for work"
 description: "Ideas and worked examples for using Claude in your own job: building a first skill, and finding and using the skills your employer's Claude account already provides."
 label: app-d-work-use-cases
 ---

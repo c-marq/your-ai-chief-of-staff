@@ -1,15 +1,15 @@
 ---
-title: "Appendix B: Sample agents"
-short_title: "Sample agents"
+title: "Appendix C: Sample agents"
+short_title: "C. Sample agents"
 description: "Ready-to-use agents for a busy professional's personal second brain, each with the full text, how to add it, a sample run and how to change it."
-label: app-b-sample-agents
+label: app-c-sample-agents
 ---
 
-(app-b)=
+(app-c)=
 
 All people, companies and data in this appendix are invented.
 
-An agent is a helper that Claude hands one job to. It works in its own space, on its own model, and hands back a result, so your main chat stays clear. Each agent is one file. The top part, between the two lines of dashes, holds its settings. The rest is its instructions in plain words.
+An agent is a helper that Claude hands one job to. It works in its own space, on its own model, and hands back a result, so your main chat stays clear. Each agent is one file. The top part, between the two lines of dashes, holds its settings. The rest is its instructions in plain words. To add several agents at once, together with the skills they work with, use a plugin from [Appendix B](#app-b-sample-plugins).
 
 These are the settings used here:
 
@@ -37,7 +37,7 @@ Only `name` and `description` are required. A setting spelled wrongly is ignored
 
 The critic runs on a different model from the creator and the code developer, on purpose. Two copies of the same model tend to miss the same mistakes. A team of agents also uses your plan's limits quickly, so run one loop at a time.
 
-(app-b-add)=
+(app-c-add)=
 ## How to add any agent
 
 **In a cloud session on your second brain (the route Chapter 2 teaches).** Ask Claude to create `.claude/agents/<name>.md` with the text, then review and merge the change, as in [Chapter 2](#ch-02-skills-and-a-second-brain). In a cloud session, agents in your repository's `.claude/agents/` folder load the same way as on your computer. An agent saved in `~/.claude/agents/` on your computer does not reach cloud sessions.
@@ -52,7 +52,7 @@ Agent files belong to Claude Code, the part of Claude that works in a folder on 
 
 ---
 
-(app-b-researcher)=
+(app-c-researcher)=
 ## Researcher: find and check facts
 
 **What it does.** You give it one question. It searches, opens the pages, checks the important facts against a second source and hands back a brief of under 300 words with its sources. It reads and searches only. When a question splits into parts, you can run one researcher per part at once.
@@ -99,7 +99,7 @@ Keep it under 300 words. Use these headings, in this order, each in bold:
 Do not add background the user did not ask for.
 ````
 
-**Add it.** Save the text above as `researcher.md`, as described in [How to add any agent](#app-b-add).
+**Add it.** Save the text above as `researcher.md`, as described in [How to add any agent](#app-c-add).
 
 **A sample run.** Dana Reyes runs operations at a small distribution company. She is choosing between two freight carriers.
 
@@ -125,7 +125,7 @@ Do not add background the user did not ask for.
 
 ---
 
-(app-b-creator)=
+(app-c-creator)=
 ## Creator: write the first version
 
 **What it does.** You give it a brief: the audience, the goal, the length and the facts. It writes the first version of a memo, a plan, an email or a one-page summary. It uses only the facts you gave it and marks anything missing instead of inventing it. It never sends anything.
@@ -165,7 +165,7 @@ You are the creator on the user's team. You turn a brief into a finished first v
 You will receive the draft and a list of problems. Fix every problem marked Must. Fix Should items when it is quick. Reply with the new draft, then **What changed**: one line per fix. If you disagree with a problem, say so in one line and explain. Do not ignore it.
 ````
 
-**Add it.** Save the text above as `creator.md`, as described in [How to add any agent](#app-b-add).
+**Add it.** Save the text above as `creator.md`, as described in [How to add any agent](#app-c-add).
 
 **A sample run.** Dana gives the creator the researcher's brief.
 
@@ -187,7 +187,7 @@ You will receive the draft and a list of problems. Fix every problem marked Must
 
 ---
 
-(app-b-critic)=
+(app-c-critic)=
 ## Critic: review before anything is sent
 
 **What it does.** You give it a draft and the brief the draft was written from. It checks the facts against your sources, then returns a ranked list: Must, Should and Nice to have. It never rewrites the draft. If the draft is good it says so and stops.
@@ -236,7 +236,7 @@ Use these headings, each in bold:
 Number every item. Keep the whole review under 300 words.
 ````
 
-**Add it.** Save the text above as `critic.md`, as described in [How to add any agent](#app-b-add).
+**Add it.** Save the text above as `critic.md`, as described in [How to add any agent](#app-c-add).
 
 **A sample run.** Dana gives the critic the creator's draft and the researcher's brief.
 
@@ -262,7 +262,7 @@ Do not give the critic permission to edit. A critic that rewrites has stopped be
 
 ---
 
-(app-b-prompt-engineer)=
+(app-c-prompt-engineer)=
 ## Prompt engineer: write and fix other agents
 
 **What it does.** It writes the instructions and the description for a new agent, to one consistent standard, and reviews an agent that gives weak results. It writes text only and never runs the agent it is working on. Build this one first, then have it draft the others.
@@ -318,7 +318,7 @@ You will receive its file and an example of what went wrong. Find the instructio
 You write and review text only. You never run the agent you are working on.
 ````
 
-**Add it.** Save the text above as `prompt-engineer.md`, as described in [How to add any agent](#app-b-add).
+**Add it.** Save the text above as `prompt-engineer.md`, as described in [How to add any agent](#app-c-add).
 
 **A sample run.** Dana wants an agent that tidies her meeting notes.
 
@@ -337,7 +337,7 @@ You write and review text only. You never run the agent you are working on.
 
 ---
 
-(app-b-orchestrator)=
+(app-c-orchestrator)=
 ## Orchestrator: run the loop
 
 **What it does.** It splits a task, hands each part to the right agent with a full brief, checks what comes back and reports to you. It runs the research, create and critique loop, with at most two rounds of fixes. It can start only the four agents named in its file.
@@ -388,7 +388,7 @@ You are the orchestrator: the user's chief of staff. You do not do the specialis
 If an agent returns something empty, off the point or against its rules, say so, send one corrected brief, and if it fails again report it to the user with the agent's name. Offer to send the agent's file to the prompt engineer.
 ````
 
-**Add it, if you want it.** You do not need this file to follow [Chapter 3](#ch-03-the-team). There, your main conversation is the orchestrator, and the My team section of your `CLAUDE.md` tells it how to run the team. This file is for when you want the main conversation to follow these exact rules and tool limits every time. Starting a session as the orchestrator replaces Claude Code's usual instructions with this file's, and your `CLAUDE.md` still loads. Save the researcher, creator, critic and prompt engineer first, then save this file next to them, as in [How to add any agent](#app-b-add).
+**Add it, if you want it.** You do not need this file to follow [Chapter 3](#ch-03-the-team). There, your main conversation is the orchestrator, and the My team section of your `CLAUDE.md` tells it how to run the team. This file is for when you want the main conversation to follow these exact rules and tool limits every time. Starting a session as the orchestrator replaces Claude Code's usual instructions with this file's, and your `CLAUDE.md` still loads. Save the researcher, creator, critic and prompt engineer first, then save this file next to them, as in [How to add any agent](#app-c-add).
 
 ::::{admonition} Steps: Start a session as the orchestrator, in Claude Code on your computer
 :class: note
@@ -424,7 +424,7 @@ To let it start any agent, change its `tools` line to `Agent, Read, Glob, Grep, 
 
 ---
 
-(app-b-agent-recommender)=
+(app-c-agent-recommender)=
 ## Agent recommender: choose your roster
 
 **What it does.** It asks up to three questions about how you work, then proposes at most five agents as a table, each with a model, effort and tools, and says which jobs should be skills instead. It proposes only. The prompt engineer writes the files you choose. [Chapter 3](#ch-03-the-team) runs the same job as one request, with no file.
@@ -472,7 +472,7 @@ A table with these columns: Agent, What it does, Model and effort, Tools it need
 End with: "Tell me which to build. The prompt engineer will write the files."
 ````
 
-**Add it.** Save the text above as `agent-recommender.md`, as described in [How to add any agent](#app-b-add).
+**Add it.** Save the text above as `agent-recommender.md`, as described in [How to add any agent](#app-c-add).
 
 **A sample run.** Dana tells the agent recommender about her week.
 
@@ -496,7 +496,7 @@ End with: "Tell me which to build. The prompt engineer will write the files."
 
 ---
 
-(app-b-code-developer)=
+(app-c-code-developer)=
 ## Code developer (showcase)
 
 **What it does.** A showcase: you see it work, and you do not need to build it to follow the book. It writes a small script for a clearly described job, runs it on a made-up example and reports what it ran. It follows the same pattern as the creator and the critic: it makes the first version and a different agent reviews it. It stays inside the project folder and never pushes or deploys.
@@ -536,7 +536,7 @@ You are the code developer. This agent is a showcase: it follows the same create
 Say plainly if you could not make it work. Never report a test as passed when you did not run it.
 ````
 
-**Add it.** Save the text above as `code-developer.md`, as described in [How to add any agent](#app-b-add). Keep it in a copy of your project, as the last line of this entry says.
+**Add it.** Save the text above as `code-developer.md`, as described in [How to add any agent](#app-c-add). Keep it in a copy of your project, as the last line of this entry says.
 
 **A sample run.** Dana asks for a script that checks carrier invoices against a rate sheet, using two invented files, `invoices.csv` and `rates.csv`. The agent writes `check_invoices.py`, runs it, and reports: "Tested on your two files. It printed one line: invoice 4417 from Bluewater, billed 1,240 against a rate of 1,150. Open question: the rate file has two rows for Tuesday routes, and I used the lower one. Is that right?"
 
@@ -549,7 +549,7 @@ Use a copy of your project, not your only copy. Ask the critic to review the cod
 
 ---
 
-(app-b-image-creator)=
+(app-c-image-creator)=
 ## Image creator (showcase)
 
 **What it does.** A showcase of how an agent uses a key safely. The Claude model only writes the prompt and makes the call. A separate image service, run by another company, does the drawing and charges for each picture, so the agent asks you to confirm the number of pictures first. The agent file never contains the key. It says where the key lives.
@@ -608,7 +608,7 @@ The key is never in this file, in a chat message, in a note or in the project fo
 2. Copy the image model's name and the service's address from the service's documentation.
 3. Open a terminal. On a Mac, type `read -s IMAGE_API_KEY && export IMAGE_API_KEY` and press Return. The cursor now waits on an empty line. If the prompt comes back instead, do not paste; type the line again. Paste the key on the empty line (nothing shows as you paste) and press Return. Then type `export IMAGE_MODEL=` followed by the model name, and `export IMAGE_API_URL=` followed by the address. On Windows, in PowerShell, type `$s = Read-Host "Key" -AsSecureString` and press Return. Paste the key (stars show in its place) and press Return. Then type `$env:IMAGE_API_KEY = (New-Object System.Net.NetworkCredential("", $s)).Password` and press Return, then `Remove-Variable s`. This works in Windows PowerShell and in PowerShell 7. Then set `$env:IMAGE_MODEL = "` and `$env:IMAGE_API_URL = "` with the values and the closing quote. These last only for that window. Do not save the key in a file.
 4. Empty the clipboard, so a later paste cannot drop the key into a chat. On a Mac, type `pbcopy < /dev/null`. On Windows, type `Set-Clipboard -Value " "`, which replaces the key with a space. If the key's characters showed on screen when you pasted, the prompt was not waiting for it: the key may now be in the terminal's history, so delete it on the service's website, make a new one and start again at step 1.
-5. Save the agent text above as `image-creator.md`, as in [How to add any agent](#app-b-add).
+5. Save the agent text above as `image-creator.md`, as in [How to add any agent](#app-c-add).
 6. Start Claude Code from the same window. Ask for one picture and check the agent asks you to confirm before it calls.
 
 **You should see**

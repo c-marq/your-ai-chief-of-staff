@@ -1,17 +1,17 @@
 ---
-title: "Appendix C: Sample plugins"
-short_title: "Sample plugins"
+title: "Appendix B: Sample plugins"
+short_title: "B. Sample plugins"
 description: "Three ready-to-use plugins that bundle the book's skills and agents, each with the full file layout, how to add it, a sample run and how to change it."
-label: app-c-sample-plugins
+label: app-b-sample-plugins
 ---
 
-(app-c)=
+(app-b)=
 
 All people, companies and data in this appendix are invented.
 
 A plugin is a folder that bundles skills and agents so that Claude loads them as one unit. Instead of adding three skills one at a time, you add one plugin. The plugin has a name, a short manifest file that describes it, and the folders that hold its parts. The text is yours to copy and change.
 
-The three plugins below are built from the rest of the book. The skills come from [Appendix A](#app-a-sample-skills), and the agents come from [Appendix B](#app-b-sample-agents). Nothing in a plugin is new magic. It is the same files, packed together so that you add them once and share them as a set.
+The three plugins below are built from the rest of the book. The skills come from [Appendix A](#app-a-sample-skills), and the agents come from [Appendix C](#app-c-sample-agents), the next appendix. Nothing in a plugin is new magic. It is the same files, packed together so that you add them once and share them as a set.
 
 | Plugin | What is inside | Use it for |
 |---|---|---|
@@ -26,7 +26,7 @@ Every plugin below has the same shape.
 - One folder, named for the plugin, in lowercase words joined by hyphens.
 - A manifest at `.claude-plugin/plugin.json`. Only the `name` is required. The rest tells you and Claude what the plugin is.
 - A `skills` folder with one folder per skill, each holding a `SKILL.md`. This is the same file you already know from Appendix A.
-- An `agents` folder with one `.md` file per agent. An agent file is the text from Appendix B, unchanged.
+- An `agents` folder with one `.md` file per agent. An agent file is the text from Appendix C, unchanged.
 
 Put everything except the manifest at the top of the plugin folder, not inside `.claude-plugin`. The manifest file is the only thing in that folder.
 
@@ -45,7 +45,7 @@ A plugin runs as you, so read any plugin before you add it, including these. The
 
 > Create the folder and files for the plugin in this appendix, exactly as written. Put them in my Claude Files folder under plugins. Show me the list of files when you are done.
 
-(app-c-add)=
+(app-b-add)=
 ## Add a plugin to the Claude desktop app
 
 You do these steps once per plugin. Each entry below gives the plugin's folder name.
@@ -82,7 +82,7 @@ To check that a folder is a well-formed plugin before you add it, and if you use
 
 ---
 
-(app-c-home-office)=
+(app-b-home-office)=
 ## Home office: your list, your morning and your inbox
 
 **What it does.** It packs the three skills for your personal day into one plugin: the to-do skill that keeps `todo.md`, the daily brief that reads it, and the email triage that sorts your inbox without sending or deleting anything. Add it once and all three are there.
@@ -120,7 +120,7 @@ home-office/
 
 **The locks stay the same.** A plugin is only a package. The email connector's send, reply, delete and change tools still go on **Always ask**, and the message box stays on **Manual**.
 
-**Add it.** Follow [the steps above](#app-c-add) with the folder `home-office`. If you already added these three skills one at a time from Appendix A, remove them first, from the **...** menu in **Plugins**, so only one copy of each is on.
+**Add it.** Follow [the steps above](#app-b-add) with the folder `home-office`. If you already added these three skills one at a time from Appendix A, remove them first, from the **...** menu in **Plugins**, so only one copy of each is on.
 
 **A sample run.** Dana Reyes, an operations manager at a small distribution company, adds the plugin on a Monday, then starts a new chat in **Cowork**.
 
@@ -159,7 +159,7 @@ Open [the Claude desktop app](https://claude.com/download) and add the home offi
 
 ---
 
-(app-c-research-desk)=
+(app-b-research-desk)=
 ## Research desk: a question in, a checked answer out
 
 **What it does.** Three agents and one skill work as a small team. The researcher finds and reads sources and reports what they say. The creator turns the findings into a deliverable, such as a one-page summary. The critic reads the draft against the sources and says what is wrong. The source-check skill is a separate step. Once the critic has reviewed the draft, Claude runs the skill on the finished text and marks each claim supported, unsupported or unclear. The person who made a thing never reviews it, so the creator and the critic are separate.
@@ -193,11 +193,11 @@ research-desk/
 }
 ```
 
-**The three agent files.** Copy each from [Appendix B](#app-b-sample-agents), unchanged, into the file named for it:
+**The three agent files.** Copy each from [Appendix C](#app-c-sample-agents), unchanged, into the file named for it:
 
-- `agents/researcher.md`: [the researcher entry](#app-b-researcher).
-- `agents/creator.md`: [the creator entry](#app-b-creator).
-- `agents/critic.md`: [the critic entry](#app-b-critic).
+- `agents/researcher.md`: [the researcher entry](#app-c-researcher).
+- `agents/creator.md`: [the creator entry](#app-c-creator).
+- `agents/critic.md`: [the critic entry](#app-c-critic).
 
 Each agent file starts with its own `name` and `description`, the same two lines a skill has.
 
@@ -232,7 +232,7 @@ Read and report only. Do not rewrite the draft, and do not change any file.
 - Quote at most a few words from a source. Give the page or section instead.
 ````
 
-**Add it.** Follow [the steps above](#app-c-add) with the folder `research-desk`. Agents load in **Cowork** and in Claude Code, so start your chat there. In Claude Code the agents are named `research-desk:researcher`, `research-desk:creator` and `research-desk:critic`. If you run the researcher in a cloud session, use an environment with full network access, as in [Chapter 2](#ch-02-skills-and-a-second-brain). The Default environment reaches only a short list of sites.
+**Add it.** Follow [the steps above](#app-b-add) with the folder `research-desk`. Agents load in **Cowork** and in Claude Code, so start your chat there. In Claude Code the agents are named `research-desk:researcher`, `research-desk:creator` and `research-desk:critic`. If you run the researcher in a cloud session, use an environment with full network access, as in [Chapter 2](#ch-02-skills-and-a-second-brain). The Default environment reaches only a short list of sites.
 
 **A sample run.** Dana wants to settle a question before she brings it to Marcus. She starts a **Cowork** chat.
 
@@ -263,7 +263,7 @@ Pick a question you actually have, such as which of two tools to buy. Open [the 
 
 ---
 
-(app-c-planning-desk)=
+(app-b-planning-desk)=
 ## Planning desk: look back, then brief the team
 
 **What it does.** One skill and three agents for managing the work itself. The weekly review reads your `todo.md` and gives you what got done, what slipped and a top three for next week. It only reads. The orchestrator plans a larger job and hands the parts to the researcher, creator and critic, so it needs the research desk plugin as well. The agent recommender tells you which agent or skill fits a task, or whether you need a new one. The prompt engineer rewrites a rough request into a clear brief for another agent.
@@ -297,11 +297,11 @@ planning-desk/
 }
 ```
 
-**The three agent files.** Copy each from [Appendix B](#app-b-sample-agents), unchanged:
+**The three agent files.** Copy each from [Appendix C](#app-c-sample-agents), unchanged:
 
-- `agents/orchestrator.md`: [the orchestrator entry](#app-b-orchestrator).
-- `agents/agent-recommender.md`: [the agent recommender entry](#app-b-agent-recommender).
-- `agents/prompt-engineer.md`: [the prompt engineer entry](#app-b-prompt-engineer).
+- `agents/orchestrator.md`: [the orchestrator entry](#app-c-orchestrator).
+- `agents/agent-recommender.md`: [the agent recommender entry](#app-c-agent-recommender).
+- `agents/prompt-engineer.md`: [the prompt engineer entry](#app-c-prompt-engineer).
 
 **The skill file.** Copy this into `planning-desk/skills/weekly-review/SKILL.md`. It reads the same `todo.md` as the to-do skill, so it uses the same section names, Today, This week, Someday and Done, and the same `(done Tue 9 Jun)` notes.
 
@@ -336,7 +336,7 @@ Keep the whole review under 200 words. Use these four bold headings, in this ord
 Do not add detail the user did not ask for.
 ````
 
-**Add it.** Follow [the steps above](#app-c-add) with the folder `planning-desk`. The weekly review skill and the prompt engineer and agent recommender work on their own. The orchestrator hands work to the researcher, creator and critic, which are in the research desk plugin, so add the research desk first. Agents load in **Cowork** and in Claude Code, so start your chat there. The weekly review skill works in a plain chat too. It reads the list that the home office plugin keeps, but the two plugins do not depend on each other.
+**Add it.** Follow [the steps above](#app-b-add) with the folder `planning-desk`. The weekly review skill and the prompt engineer and agent recommender work on their own. The orchestrator hands work to the researcher, creator and critic, which are in the research desk plugin, so add the research desk first. Agents load in **Cowork** and in Claude Code, so start your chat there. The weekly review skill works in a plain chat too. It reads the list that the home office plugin keeps, but the two plugins do not depend on each other.
 
 **Start the orchestrator.** To run a whole session as the orchestrator, open a terminal in your project folder and type `claude --agent planning-desk:orchestrator`. The plugin's name in front keeps it apart from any other agent with the same name. This needs Claude Code, and it is optional: [Chapter 3](#ch-03-the-team) runs the team with your main conversation and your `CLAUDE.md` instead, with no plugin. In Cowork, ask for it by name: "Use the orchestrator to plan this job." If it cannot start the researcher, creator or critic, ask Claude: "Change the orchestrator's tools line to use the full names, such as research-desk:researcher." Then read the change before you save it.
 

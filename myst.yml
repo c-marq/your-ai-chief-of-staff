@@ -31,12 +31,13 @@ project:
     - title: Appendices
       children:
         - file: appendices/appendix-a-sample-skills.md
-        - file: appendices/appendix-b-sample-agents.md
-        - file: appendices/appendix-c-sample-plugins.md
+        - file: appendices/appendix-b-sample-plugins.md
+        - file: appendices/appendix-c-sample-agents.md
         - file: appendices/appendix-d-work-use-cases.md
         - file: appendices/appendix-e-commands-shortcuts.md
         - file: appendices/appendix-f-install-troubleshooting.md
         - file: appendices/appendix-g-glossary.md
+        - file: appendices/appendix-h-slides.md
 
 site:
   title: "Your AI Chief of Staff, Part One"

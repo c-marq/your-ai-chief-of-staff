@@ -1,6 +1,6 @@
 ---
 title: "Appendix F: Install and troubleshooting"
-short_title: "Install and troubleshooting"
+short_title: "F. Install and troubleshooting"
 description: "How to install each tool the sessions use, and what to try when something does not work, with Mac steps and the Windows differences."
 label: app-f-install-troubleshooting
 ---
@@ -188,14 +188,14 @@ This entry covers Claude in Chrome, your GitHub repository, the Claude GitHub ap
 (app-f-session-3-setup)=
 ## Session 3 setup: agents, plugins and keys
 
-This entry covers the critic and the rest of the team, the sample plugins and a key for the image creator. The steps are in [Chapter 3](#ch-03-the-team), [](#app-b-sample-agents) and [](#app-c-sample-plugins).
+This entry covers the critic and the rest of the team, the sample plugins and a key for the image creator. The steps are in [Chapter 3](#ch-03-the-team), [](#app-c-sample-agents) and [](#app-b-sample-plugins).
 
 | What happens | Try this |
 |---|---|
 | Claude says the critic does not exist | Check on GitHub that `critic.md` is in `.claude/agents/`, which means the pull request was merged. Then start a new session. |
 | A plugin's agents are grayed out | Agents and hooks in a plugin run only in Cowork and Claude Code. In a plain chat they are grayed out. If your message box shows **Chat** and **Cowork**, choose **Cowork**. |
-| A cloud session does not use a plugin's agents | A cloud session uses the agent files in your repository's `.claude/agents/` folder, not the plugins you added in the desktop app. Save the agent files in the repository, as in [How to add any agent](#app-b-add). |
-| The app cannot find a plugin's manifest | Ask Claude to make the zip again with the plugin's files at the top level of the zip, and upload that. See [](#app-c-add). |
+| A cloud session does not use a plugin's agents | A cloud session uses the agent files in your repository's `.claude/agents/` folder, not the plugins you added in the desktop app. Save the agent files in the repository, as in [How to add any agent](#app-c-add). |
+| The app cannot find a plugin's manifest | Ask Claude to make the zip again with the plugin's files at the top level of the zip, and upload that. See [](#app-b-add). |
 | Two copies of a skill are listed | You added the same skill on its own and inside a plugin. Remove one from its **...** menu in **Plugins**. |
 | The orchestrator cannot start its agents | Use the full names, such as `research-desk:researcher`. Ask Claude: "Change the orchestrator's tools line to use the full names." The orchestrator file is optional: Chapter 3 works without it. |
 | The image creator says a variable is empty | It needs `IMAGE_API_KEY`, `IMAGE_MODEL` and `IMAGE_API_URL`. Set them yourself, in your own terminal, before you start Claude Code from that same window. Do not paste the key into a chat. |

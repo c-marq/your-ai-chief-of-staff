@@ -1,6 +1,6 @@
 ---
 title: "Appendix E: Commands and shortcuts"
-short_title: "Commands and shortcuts"
+short_title: "E. Commands and shortcuts"
 description: "The shortcuts, menus and spoken phrases each session uses, with Mac keys first and Windows keys in parentheses."
 label: app-e-commands-shortcuts
 ---
@@ -122,7 +122,7 @@ All three commands work in cloud sessions.
 | Save work you can see is missing | "Commit and push." |
 | Put the changes up for review | "Open a pull request for these changes." |
 
-The agents behind these phrases are in [](#app-b-sample-agents).
+The agents behind these phrases are in [](#app-c-sample-agents).
 
 (app-e-session-3)=
 ## Session 3: the team, plugins and keys
@@ -133,10 +133,10 @@ Everything in Session 3 is spoken to Claude except the items marked as a termina
 |---|---|
 | See your plan limits and what used them | `/usage` in Claude Code on your computer. In a cloud session, use **Settings**, then **Usage** in the app |
 | Name an agent in a request | Type **@** and pick it from the list, or write "Use the critic to review this draft." |
-| Run the loop with a fixed orchestrator (optional, terminal command) | `claude --agent orchestrator`. Chapter 3 does not need it. See [](#app-b-orchestrator) |
+| Run the loop with a fixed orchestrator (optional, terminal command) | `claude --agent orchestrator`. Chapter 3 does not need it. See [](#app-c-orchestrator) |
 | Try a plugin folder for one session (terminal command) | `claude --plugin-dir ./home-office` |
 | Check that a folder is a well-formed plugin (terminal command) | `claude plugin validate ./home-office` |
-| Add a plugin in the Claude desktop app | **Plugins** in the sidebar, then **Add**, then **Upload plugin**, then the zip file. See [](#app-c-add) |
+| Add a plugin in the Claude desktop app | **Plugins** in the sidebar, then **Add**, then **Upload plugin**, then the zip file. See [](#app-b-add) |
 | Keep a key outside the chat, in a cloud session | [claude.ai/code](https://claude.ai/code), the environment's settings, the **Network secrets** row, then **Add secret**, with the websites that may receive it |
 
 Never type a key into a message. The rules are in [Chapter 3](#ch-03-the-team).
